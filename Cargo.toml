@@ -1,0 +1,19 @@
+[package]
+name = "trying"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+actix-web = { version = "4"}
+#handlebars = {version = "5.1.1", features = ["dir_source"]}
+surrealdb = "1.1.1"
+uuid = {version = "1.7.0", features = ["v4"]}
+serde = {version = "^1.0.196", features = ["derive"]}
+env_logger = "0.11.1"
+log = "0.4.20"
+strum_macros = "0.26.0"
+strum = {version = "0.26.0", features = ["derive"]}
+aws-sdk-dynamodb = "^0.8"
+aws-config = "^0.8"
